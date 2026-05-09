@@ -10,18 +10,17 @@ This repository contains a selected writing sample demonstrating my research, an
 Policy Limitations in Dual-Use Risk Research and Technology Applications
 
 - **Format:** PDF
-- **View Online:** [Open Writing Sample](./AI Security Applied to AIxBio - Victoria Macali.pdf)
+- **View Online:**   [Open Writing Sample](./AI%20Security%20Applied%20to%20AIxBio%20-%20Victoria%20Macali.pdf)
+- 
 
----
-
-## 🧠 Overview
+## 🧬 Overview
 
 This writing sample focuses on themes related to:
 
-- Dual-use technology and policy implications  
-- Security risk analysis and red teaming approaches  
-- Data-informed decision-making in technical systems  
-- Governance challenges in emerging technologies  
+- 🔬 Dual-use technology and policy implications  
+- 🔒 Security risk analysis and red teaming approaches  
+- 💾 Data-informed decision-making in technical systems  
+- 📝 Governance challenges in emerging technologies  
 
 The work emphasizes clear analytical reasoning, structured argumentation, and policy-relevant framing of technical concepts.
 
